@@ -14,6 +14,8 @@ router.post("/logout", (req, res) => {
         });
         return res.status(200).json({
             success: true,
+            secure: true,
+            sameSite: "None",
             message: "Logged out successfully",
         });
     } catch (error) {
