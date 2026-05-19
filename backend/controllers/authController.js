@@ -50,6 +50,8 @@ export const signupController = async (req, res, next) => {
         res.cookie("token", token, {
             withCredential: true,
             httpOnly: false,
+            secure: true,
+            sameSite: "None"
         });
         res.status(201).json({
             message: "User signed up successfully",
@@ -88,6 +90,8 @@ export const loginController = async (req, res) => {
         res.cookie("token", token, {
             withCredential: true,
             httpOnly: false,
+            secure: true,
+            sameSite: "None"
         });
         res.status(201).json({
             message: "User logged in successfully",
