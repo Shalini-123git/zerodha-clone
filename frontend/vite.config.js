@@ -7,17 +7,11 @@ export default defineConfig({
   server: {
     host: true,
     port: process.env.PORT || 8080,
-    allowedHosts: [
-      'zerodha-clone-zx6o.onrender.com',
-      'zerodha-clone-dashboard-f0zn.onrender.com'
-    ]
+    allowedHosts: 'all'
   },
   preview: {
     host: true,
     port: process.env.PORT || 8080,
-    allowedHosts: [
-      'zerodha-clone-zx6o.onrender.com',
-      'zerodha-clone-dashboard-f0zn.onrender.com'
-    ]
+    allowedHosts: 'all'
   }
 })
