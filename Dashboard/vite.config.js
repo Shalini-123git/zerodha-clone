@@ -1,17 +1,14 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
   server: {
-    host: true,
-    port: process.env.PORT || 8000,
-    allowedHosts: true
+    port: 8000
   },
   preview: {
-    host: true,
-    port: process.env.PORT || 8000,
-    allowedHosts: true
+    port: parseInt(process.env.PORT || '8080'),
+    host: '0.0.0.0',
+    allowedHosts: ['healthcheck.railway.app', 'https://zerodha-clone-zx6o.onrender.com', 'https://zerodha-clone-dashboard-f0zn.onrender.com']
   }
 })
