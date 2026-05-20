@@ -9,6 +9,10 @@ export default defineConfig({
   preview: {
     port: parseInt(process.env.PORT || '8080'),
     host: '0.0.0.0',
-    allowedHosts: ['healthcheck.railway.app', 'https://zerodha-clone-zx6o.onrender.com', 'https://zerodha-clone-dashboard-f0zn.onrender.com']
+    allowedHosts: [
+      'healthcheck.railway.app',
+      'zerodha-clone-zx6o.onrender.com',
+      'zerodha-clone-dashboard-f0zn.onrender.com'
+    ]
   }
 })
