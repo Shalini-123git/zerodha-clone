@@ -10,12 +10,12 @@ router.post("/login", loginController);
 router.post("/logout", (req, res) => {
     try {
         res.clearCookie("token", {
-            httpOnly: true
+            httpOnly: true,
+            secure: true,
+            sameSite: "None",
         });
         return res.status(200).json({
             success: true,
-            secure: true,
-            sameSite: "None",
             message: "Logged out successfully",
         });
     } catch (error) {
