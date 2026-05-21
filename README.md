@@ -2,6 +2,10 @@
 
 A full-stack Zerodha-inspired stock trading platform built with React, Vite, Node.js, Express, MongoDB, and Mongoose. The project is split into a public landing website, an authenticated trading dashboard, and a backend API.
 
+🔗 **Live Demo:** [Click here to view](https://zealous-alignment-production-5207.up.railway.app/)
+
+---
+
 ## Project Structure
 
 ```text
